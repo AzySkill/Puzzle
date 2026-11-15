@@ -1,0 +1,15 @@
+/**
+ * Taquin Puzzle Game
+ */
+(() => {
+  // Wait for the DOM to be fully loaded before running the main function
+  document.addEventListener('DOMContentLoaded', () => {
+    console.log('DOM fully loaded and parsed. Todo: the rest.');
+  });
+
+  // Handle unmanaged errors
+  window.onerror = (message, source, lineno, colno, error) => {
+    console.error(message, source, lineno, colno, error);
+    alert('An error occurred, please accept our apologies.');
+  };
+})();
