@@ -1,4 +1,4 @@
-# Be My Dev on Javascript basics through a game of "Taquin"
+# Javascript basics through a puzzle game
 
 ## Play rules
 
