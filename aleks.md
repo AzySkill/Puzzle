@@ -48,11 +48,11 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 
 <!-- Pour chaque bug : le problème, la cause, la solution, et qui a trouvé la solution. -->
 
-| Bug | Cause | Solution | Trouvé par |
-|---|---|---|---|
-| Erreur de syntaxe à la fin du fichier, le script ne se lance pas | Une accolade `};` en trop, et la fonction `(() => { ... })` fermée sans être appelée | Fermer dans l'ordre inverse et appeler la fonction : `})();` | Moi (2ᵉ essai) |
-| J'avais supprimé `DOMContentLoaded` et `window.onerror` | Effacés en écrivant mon code | Remis en bas du fichier | Moi |
-| `npm run check` : erreur de format | Espaces en trop en début de ligne (lignes 4 et 16) | Enlever les espaces, ou lancer `npm.cmd run format` | Moi (ligne 4) ; ligne 16 à corriger |
+| Bug                                                              | Cause                                                                                | Solution                                                     | Trouvé par                          |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------ | ----------------------------------- |
+| Erreur de syntaxe à la fin du fichier, le script ne se lance pas | Une accolade `};` en trop, et la fonction `(() => { ... })` fermée sans être appelée | Fermer dans l'ordre inverse et appeler la fonction : `})();` | Moi (2ᵉ essai)                      |
+| J'avais supprimé `DOMContentLoaded` et `window.onerror`          | Effacés en écrivant mon code                                                         | Remis en bas du fichier                                      | Moi                                 |
+| `npm run check` : erreur de format                               | Espaces en trop en début de ligne (lignes 4 et 16)                                   | Enlever les espaces, ou lancer `npm.cmd run format`          | Moi (ligne 4) ; ligne 16 à corriger |
 
 ## Code donné par Claude
 
