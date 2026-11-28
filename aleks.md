@@ -16,6 +16,7 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 
 ### Fonctionnalités obligatoires
 
+- [x] Préparer le fichier : constantes, objet `game`, variables du DOM
 - [ ] Créer la grille de tuiles dans `#grid-container`
 - [ ] Mélanger les tuiles (mélange résoluble, avec les inversions)
 - [ ] Case vide sans contenu (`:empty`)
@@ -35,9 +36,23 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 
 <!-- Une section par étape : ce que j'ai fait, comment ça marche, ce que j'ai appris. -->
 
+### Étape 1 : préparation du fichier `script.js` (28/11/2026)
+
+- **Constantes** `SIZE = 4` (grille 4×4) et `BANDS` (les couleurs des lignes : `pink`, `yellow`, `lime`, `cyan`). Elles sont en majuscules parce que leur valeur ne change jamais.
+- **Objet `game`** : il regroupe l'état de la partie (`tiles`, `moves`, `seconds`, `timer`, `isWon`). L'état est gardé en mémoire et pas dans la page (amélioration niveau 3).
+- **Variables pour les éléments de la page** : `gridContainer`, `movesValue`, `timeValue`, `winOverlay`, `winMeta`. Elles sont déclarées vides et seront remplies une fois la page chargée, pour ne chercher chaque élément qu'une seule fois.
+- **`draggedIndex`** : retiendra la position de la tuile en train d'être glissée (pour le glisser-déposer).
+- J'ai gardé les deux blocs du prof : `DOMContentLoaded` (lancer le code quand la page est prête) et `window.onerror` (gestion des erreurs imprévues).
+
 ## Bugs rencontrés
 
 <!-- Pour chaque bug : le problème, la cause, la solution, et qui a trouvé la solution. -->
+
+| Bug | Cause | Solution | Trouvé par |
+|---|---|---|---|
+| Erreur de syntaxe à la fin du fichier, le script ne se lance pas | Une accolade `};` en trop, et la fonction `(() => { ... })` fermée sans être appelée | Fermer dans l'ordre inverse et appeler la fonction : `})();` | Moi (2ᵉ essai) |
+| J'avais supprimé `DOMContentLoaded` et `window.onerror` | Effacés en écrivant mon code | Remis en bas du fichier | Moi |
+| `npm run check` : erreur de format | Espaces en trop en début de ligne (lignes 4 et 16) | Enlever les espaces, ou lancer `npm.cmd run format` | Moi (ligne 4) ; ligne 16 à corriger |
 
 ## Code donné par Claude
 
