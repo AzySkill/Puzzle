@@ -13,12 +13,14 @@
     timer: null,
     isWon: false,
   };
-   let gridContainer;
+  
+  let gridContainer;
   let movesValue;
   let timeValue;
   let winOverlay;
   let winMeta;
   let draggedIndex = null;
+  
   // Wait for the DOM to be fully loaded before running the main function
   document.addEventListener('DOMContentLoaded', () => {
     console.log('DOM fully loaded and parsed. Todo: the rest.');
