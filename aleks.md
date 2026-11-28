@@ -44,6 +44,13 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 - **`draggedIndex`** : retiendra la position de la tuile en train d'être glissée (pour le glisser-déposer).
 - J'ai gardé les deux blocs du prof : `DOMContentLoaded` (lancer le code quand la page est prête) et `window.onerror` (gestion des erreurs imprévues).
 
+### Étape 2 : compter les inversions (28/11/2026)
+
+- **Fonction `countInversions(tiles)`** : elle reçoit le tableau des tuiles (0 = case vide) et renvoie le nombre d'inversions.
+- `filter((n) => n !== 0)` retire la case vide, qui ne compte pas.
+- Deux boucles `for` imbriquées comparent chaque tuile avec toutes celles qui viennent **après** elle : si un nombre plus grand est placé avant un plus petit, c'est une inversion.
+- Elle servira à vérifier que le mélange peut être résolu.
+
 ## Bugs rencontrés
 
 <!-- Pour chaque bug : le problème, la cause, la solution, et qui a trouvé la solution. -->
