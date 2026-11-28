@@ -21,6 +21,19 @@
   let winMeta;
   let draggedIndex = null;
   
+  function countInversions(tiles) {
+    const numbers = tiles.filter((n) => n !== 0);
+    let inversions = 0;
+    for (let i = 0; i < numbers.length; i++) {
+      for (let j = i + 1; j < numbers.length; j++) {
+        if (numbers[i] > numbers[j]) {
+          inversions++;
+        }
+      }
+    }
+    return inversions;
+  }
+
   // Wait for the DOM to be fully loaded before running the main function
   document.addEventListener('DOMContentLoaded', () => {
     console.log('DOM fully loaded and parsed. Todo: the rest.');
