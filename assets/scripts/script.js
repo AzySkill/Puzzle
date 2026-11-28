@@ -13,14 +13,14 @@
     timer: null,
     isWon: false,
   };
-  
+
   let gridContainer;
   let movesValue;
   let timeValue;
   let winOverlay;
   let winMeta;
   let draggedIndex = null;
-  
+
   function countInversions(tiles) {
     const numbers = tiles.filter((n) => n !== 0);
     let inversions = 0;
