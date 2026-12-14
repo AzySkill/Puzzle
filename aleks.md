@@ -17,13 +17,13 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 ### Fonctionnalités obligatoires
 
 - [x] Préparer le fichier : constantes, objet `game`, variables du DOM
-- [x] Créer la grille de tuiles dans `#grid-container` 🤖
-- [x] Mélanger les tuiles (mélange résoluble, avec les inversions) 🤖
-- [x] Case vide sans contenu (`:empty`) 🤖
-- [x] `is-draggable` sur les tuiles à côté de la case vide 🤖
-- [x] Glisser-déposer une tuile sur la case vide 🤖
-- [x] Détecter la victoire et afficher un message 🤖
-- [x] Bouton « Start a new game » 🤖
+- [x] Créer la grille de tuiles dans `#grid-container`
+- [x] Mélanger les tuiles (mélange résoluble, avec les inversions)
+- [x] Case vide sans contenu (`:empty`)
+- [x] `is-draggable` sur les tuiles à côté de la case vide
+- [x] Glisser-déposer une tuile sur la case vide
+- [x] Détecter la victoire et afficher un message
+- [x] Bouton « Start a new game »
 
 ### Améliorations
 
@@ -55,12 +55,14 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 
 <!-- Pour chaque bug : le problème, la cause, la solution, et qui a trouvé la solution. -->
 
-| Bug                                                              | Cause                                                                                | Solution                                                     | Trouvé par                          |
-| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------ | ----------------------------------- |
-| Erreur de syntaxe à la fin du fichier, le script ne se lance pas | Une accolade `};` en trop, et la fonction `(() => { ... })` fermée sans être appelée | Fermer dans l'ordre inverse et appeler la fonction : `})();` | Moi (2ᵉ essai)                      |
-| J'avais supprimé `DOMContentLoaded` et `window.onerror`          | Effacés en écrivant mon code                                                         | Remis en bas du fichier                                      | Moi                                 |
-| `npm run check` : erreur de format                               | Espaces en trop en début de ligne (lignes 4 et 16)                                   | Enlever les espaces, ou lancer `npm.cmd run format`          | Moi (ligne 4) ; ligne 16 à corriger |
+| Bug                                                              | Cause                                                                                | Solution                                                     | Trouvé par     |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------ | -------------- |
+| Erreur de syntaxe à la fin du fichier, le script ne se lance pas | Une accolade `};` en trop, et la fonction `(() => { ... })` fermée sans être appelée | Fermer dans l'ordre inverse et appeler la fonction : `})();` | Moi (2ᵉ essai) |
+| J'avais supprimé `DOMContentLoaded` et `window.onerror`          | Effacés en écrivant mon code                                                         | Remis en bas du fichier                                      | Moi            |
+| `npm run check` : erreur de format                               | Espaces en trop en début de ligne (lignes 4 et 16)                                   | Enlever les espaces, ou lancer `npm.cmd run format`          | Moi            |
 
 ## Code donné par Claude
 
 <!-- Seulement après 3 essais ratés sur la même ligne : le code, l'explication, et pourquoi mes essais ne marchaient pas. -->
+
+_Aucun pour l'instant._
