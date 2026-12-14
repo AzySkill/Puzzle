@@ -3,7 +3,7 @@
 Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzzle-game).
 
 - Dépôt : https://github.com/AzySkill/Puzzle
-- Démo en ligne : _à venir_
+- Démo en ligne : https://azyskill.github.io/Puzzle/
 
 ## Comment je travaille
 
@@ -27,9 +27,9 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 
 ### Améliorations
 
-- [ ] Niveau 1 : coups, chrono `MM:SS`, écran « Solved! », plateau verrouillé
-- [ ] Niveau 2 : clic / tap, `is-home`, `data-band`, score + local storage, animation de coup invalide
-- [ ] Niveau 3 : clavier, choix de la taille, état du jeu dans un objet
+- [x] Niveau 1 : coups, chrono `MM:SS`, écran « Solved! », plateau verrouillé
+- [ ] Niveau 2 : clic / tap, `is-home`, `data-band`, score + local storage, animation de coup invalide (fait : `is-home`, `data-band`, `is-dragging`, `is-drop-target`)
+- [ ] Niveau 3 : clavier, choix de la taille, état du jeu dans un objet (fait : état du jeu dans l'objet `game`)
 - [ ] Boss final : tests Playwright
 
 ## Ce que j'ai fait
