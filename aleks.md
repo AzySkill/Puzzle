@@ -17,13 +17,13 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 ### Fonctionnalités obligatoires
 
 - [x] Préparer le fichier : constantes, objet `game`, variables du DOM
-- [ ] Créer la grille de tuiles dans `#grid-container`
-- [ ] Mélanger les tuiles (mélange résoluble, avec les inversions)
-- [ ] Case vide sans contenu (`:empty`)
-- [ ] `is-draggable` sur les tuiles à côté de la case vide
-- [ ] Glisser-déposer une tuile sur la case vide
-- [ ] Détecter la victoire et afficher un message
-- [ ] Bouton « Start a new game »
+- [x] Créer la grille de tuiles dans `#grid-container` 🤖
+- [x] Mélanger les tuiles (mélange résoluble, avec les inversions) 🤖
+- [x] Case vide sans contenu (`:empty`) 🤖
+- [x] `is-draggable` sur les tuiles à côté de la case vide 🤖
+- [x] Glisser-déposer une tuile sur la case vide 🤖
+- [x] Détecter la victoire et afficher un message 🤖
+- [x] Bouton « Start a new game » 🤖
 
 ### Améliorations
 
@@ -64,5 +64,3 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 ## Code donné par Claude
 
 <!-- Seulement après 3 essais ratés sur la même ligne : le code, l'explication, et pourquoi mes essais ne marchaient pas. -->
-
-_Aucun pour l'instant._
