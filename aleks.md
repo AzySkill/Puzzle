@@ -65,4 +65,13 @@ Projet basé sur le template [efp-be/puzzle-game](https://github.com/efp-be/puzz
 
 <!-- Seulement après 3 essais ratés sur la même ligne : le code, l'explication, et pourquoi mes essais ne marchaient pas. -->
 
-_Aucun pour l'instant._
+### 🤖 Code donné par Claude : remise à zéro de `draggedIndex` dans `handleDrop` (14/12/2026)
+
+Je lui ai demandé de le faire directement, sans passer par les 3 essais, pour gagner du temps avant le rendu.
+
+```js
+draggedIndex = null;
+```
+
+- **Le bug** : après un dépôt réussi, `moveTile` redessine toute la grille avec `createGrid`. La tuile qu'on avait glissée est supprimée de la page, donc l'événement `dragend` part d'un élément qui n'existe plus et ne remonte jamais jusqu'à `gridContainer`. `handleDragEnd` ne s'exécute pas, et `draggedIndex` garde l'ancienne position.
+- **La solution** : remettre `draggedIndex` à `null` à la fin de `handleDrop`, comme le fait `handleDragEnd`.

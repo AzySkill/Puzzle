@@ -179,6 +179,9 @@
     if (draggedIndex !== null && target && target.textContent === '') {
       moveTile(draggedIndex);
     }
+    // La grille vient d'etre redessinee : l'ancienne tuile n'existe plus,
+    // donc "dragend" n'arrivera pas jusqu'a la grille. On remet a zero ici.
+    draggedIndex = null;
   }
 
   // Appele meme si on lache la tuile en dehors de la grille
